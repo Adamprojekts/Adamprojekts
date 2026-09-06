@@ -11,6 +11,4 @@ Dokumente und Alltag.
 | [**PDF-Prüfer**](https://github.com/Adamprojekts/pdf-pruefer) | Rechtschreib- und Grammatikprüfung deutscher PDFs im Browser (pdf.js + LanguageTool). *Showcase, kein Quellcode.* |
 | [**Fall-zu-Gesetz**](https://github.com/Adamprojekts/fall-zu-gesetz) | Findet passende Gesetzesparagrafen zu einer frei formulierten Fallbeschreibung. *Showcase, kein Quellcode.* |
 
-Außerdem in Arbeit: **Blitz Brigade Clone** — ein 3D-Ego-Shooter im Browser mit Three.js.
-
-**Technik:** Python · JavaScript · FastAPI · React · Three.js
+**Technik:** Python · JavaScript · FastAPI · React
