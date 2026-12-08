@@ -12,7 +12,6 @@ Ich lerne, indem ich Dinge selbst baue, ausprobiere, messe und die Fehler aufsch
 | [**KI-Dorf**](https://github.com/Adamprojekts/ki-dorf) | Eine private, lokale KI-Umgebung: Sprachmodell, Chat, Internetrecherche, Gedächtnis mit Suche. | 35-Mrd.-Parameter-Modell auf einer Gaming-Grafikkarte, Sicherheit und Prompt-Injection als Lernthema |
 | [**Alfred**](https://github.com/Adamprojekts/alfred-showcase) | Persönlicher Sprach- und Chat-Assistent mit Werkzeugen, Kalender und Telegram. | ca. 54.000 Zeilen Python, über 1.400 automatische Tests, seit Juni 2026 |
 | [**PDF-Prüfer**](https://github.com/Adamprojekts/pdf-pruefer) | Rechtschreibprüfung für deutsche PDFs im Browser. | [Live-Demo](https://adamprojekts.github.io/pdf-pruefer/), Code offen (MIT) |
-| [**Fall-zu-Gesetz**](https://github.com/Adamprojekts/fall-zu-gesetz) | Findet passende Gesetzesparagrafen zu einer Fallbeschreibung. | Vorläufer-Idee von Seekbook |
 
 Viele dieser Repositories enthalten **nur die Beschreibung** (kein Quellcode), weil die Programme mit privaten Daten arbeiten. Der PDF-Prüfer ist das Beispiel mit offenem Code.
 
